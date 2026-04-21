@@ -1,0 +1,1514 @@
+{
+  "code_programme": "5319",
+  "programme": "Charpenterie-menuiserie",
+  "annee_approbation": 2008,
+  "sanction": "Diplôme d'études professionnelles",
+  "unites_totales": 90,
+  "duree_totale_h": 1350,
+  "nombre_competences": 19,
+  "source": "Programme d'études 5319 Charpenterie-menuiserie, MELS, 2008",
+  "schema_version": "1.0",
+  "notes_schema": {
+    "types_competence": "comportement ou situation",
+    "id_critere_comportement": "C{num}-E{num}-{num} pour critères par élément, C{num}-G-{num} pour critères globaux",
+    "id_critere_situation": "C{num}-P{info|real|synth}-{num} pour critères de participation",
+    "transversal": "true si le critère apparaît avec la même formulation dans la majorité des compétences techniques"
+  },
+  "competences": [
+    {
+      "numero": 1,
+      "code": "261651",
+      "enonce": "Se situer au regard du métier et de la démarche de formation.",
+      "titre_court": "Métier et formation",
+      "duree_h": 15,
+      "unites": 1,
+      "type": "situation",
+      "elements": [
+        { "numero": 1, "enonce": "Connaître la réalité du métier." },
+        { "numero": 2, "enonce": "Comprendre le programme de formation." },
+        { "numero": 3, "enonce": "Préciser son orientation professionnelle." }
+      ],
+      "phases": [
+        {
+          "code": "info",
+          "nom": "Phase d'information",
+          "criteres_participation": [
+            { "id": "C1-Pinfo-1", "texte": "Recueille des données sur la majorité des sujets à traiter." },
+            { "id": "C1-Pinfo-2", "texte": "Exprime convenablement sa perception du métier en faisant le lien avec les données recueillies." }
+          ]
+        },
+        {
+          "code": "real",
+          "nom": "Phase de réalisation",
+          "criteres_participation": [
+            { "id": "C1-Preal-1", "texte": "Donne son opinion sur quelques exigences auxquelles il faut satisfaire pour pratiquer le métier." },
+            { "id": "C1-Preal-2", "texte": "Fait un examen sérieux des documents soumis." },
+            { "id": "C1-Preal-3", "texte": "Exprime convenablement sa perception et ses réactions en ce qui concerne le programme de formation au cours d'une rencontre de groupe." }
+          ]
+        },
+        {
+          "code": "synth",
+          "nom": "Phase de synthèse",
+          "criteres_participation": [
+            { "id": "C1-Psynth-1", "texte": "Présente un bilan de ses goûts, de ses aptitudes, de ses connaissances du domaine ainsi que ses qualités personnelles." },
+            { "id": "C1-Psynth-2", "texte": "Justifie sa décision quant au fait de poursuivre ou non le programme de formation." }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "code": "254992",
+      "enonce": "Prévenir les atteintes à la santé, à la sécurité et à l'intégrité physique sur les chantiers de construction.",
+      "titre_court": "Santé et sécurité sur les chantiers de construction",
+      "duree_h": 30,
+      "unites": 2,
+      "type": "situation",
+      "elements": [
+        { "numero": 1, "enonce": "Développer une attitude responsable à l'égard des agresseurs de la santé et de la sécurité." },
+        { "numero": 2, "enonce": "Être consciente ou conscient de l'importance de respecter les normes et les règlements en matière de santé et de sécurité au travail." },
+        { "numero": 3, "enonce": "Reconnaître une situation dangereuse ou un comportement à risque et les mesures préventives applicables." }
+      ],
+      "phases": [
+        {
+          "code": "info",
+          "nom": "Phase d'information",
+          "criteres_participation": [
+            { "id": "C2-Pinfo-1", "texte": "Consulte les sources d'information mises à sa disposition." },
+            { "id": "C2-Pinfo-2", "texte": "Décrit des avantages de respecter les normes et les règlements en matière de santé et de sécurité." }
+          ]
+        },
+        {
+          "code": "real",
+          "nom": "Phase de réalisation",
+          "criteres_participation": [
+            { "id": "C2-Preal-1", "texte": "Participe avec sérieux aux activités proposées." },
+            { "id": "C2-Preal-2", "texte": "Énonce des principes d'un comportement sécuritaire." },
+            { "id": "C2-Preal-3", "texte": "Dresse une liste de risques liés aux chantiers de construction ainsi que de mesures préventives applicables." }
+          ]
+        },
+        {
+          "code": "synth",
+          "nom": "Phase de synthèse",
+          "criteres_participation": [
+            { "id": "C2-Psynth-1", "texte": "Présente un bilan contenant un résumé des connaissances et habiletés nouvellement acquises." },
+            { "id": "C2-Psynth-2", "texte": "Présente une évaluation de sa propre attitude à l'égard de la santé et de la sécurité au travail." },
+            { "id": "C2-Psynth-3", "texte": "Présente les objectifs et les moyens à prendre pour préserver sa santé, sa sécurité et son intégrité physique, ainsi que celles des autres, sur un chantier de construction." }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "code": "261665",
+      "enonce": "Utiliser des outils manuels portatifs et des outils électriques pour effectuer des assemblages.",
+      "titre_court": "Réalisation d'assemblages",
+      "duree_h": 75,
+      "unites": 5,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de spécifications et de dessins.",
+        "À l'aide d'organes d'assemblage.",
+        "À l'aide des instruments de mesurage et de traçage.",
+        "À l'aide des outils portatifs appropriés."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C3-E1-1", "texte": "Interprétation juste des spécifications et des dessins." },
+            { "id": "C3-E1-2", "texte": "Choix approprié des outils portatifs, des instruments de mesure et de traçage." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Tracer et mesurer des pièces.",
+          "criteres": [
+            { "id": "C3-E2-1", "texte": "Précision du relevé." },
+            { "id": "C3-E2-2", "texte": "Répétition conforme des mesures dans les mêmes positions sur le matériau à tailler." },
+            { "id": "C3-E2-3", "texte": "Technique appropriée de traçage des angles." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Couper et façonner les matériaux.",
+          "criteres": [
+            { "id": "C3-E3-1", "texte": "Choix approprié de l'outil de coupe." },
+            { "id": "C3-E3-2", "texte": "Ajustement adéquat des outils de sciage, de façonnage, de perçage, et de ponçage." },
+            { "id": "C3-E3-3", "texte": "Précision de la coupe et du façonnage des matériaux." },
+            { "id": "C3-E3-4", "texte": "Technique d'utilisation sécuritaire et efficace des outils portatifs électriques." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Clouer et visser des pièces en différentes positions.",
+          "criteres": [
+            { "id": "C3-E4-1", "texte": "Choix pertinent des clous, des vis et des dispositifs d'ancrage." },
+            { "id": "C3-E4-2", "texte": "Utilisation efficace et sécuritaire des outils de clouage et de vissage manuels et électriques." },
+            { "id": "C3-E4-3", "texte": "Position appropriée des pièces à clouer et à visser." },
+            { "id": "C3-E4-4", "texte": "Manipulation sécuritaire des outils pneumatiques." },
+            { "id": "C3-E4-5", "texte": "Utilisation pertinente du chasse-clou et des accessoires." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Réunir les éléments façonnés.",
+          "criteres": [
+            { "id": "C3-E5-1", "texte": "Choix approprié du mode et des organes d'assemblage." },
+            { "id": "C3-E5-2", "texte": "Technique efficace de collage." },
+            { "id": "C3-E5-3", "texte": "Solidité de la liaison." },
+            { "id": "C3-E5-4", "texte": "Esthétique de l'ouvrage." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Faire l'entretien préventif des outils.",
+          "criteres": [
+            { "id": "C3-E6-1", "texte": "Choix approprié du lubrifiant." },
+            { "id": "C3-E6-2", "texte": "Bon affûtage des outils de coupe et de façonnage." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C3-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C3-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C3-G-3", "texte": "Vérification de la qualité des assemblages.", "transversal": false },
+        { "id": "C3-G-4", "texte": "Propreté de l'aire de travail.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 4,
+      "code": "261676",
+      "enonce": "Traiter de l'information liée à des plans, à des devis et à des croquis.",
+      "titre_court": "Plans, devis et croquis",
+      "duree_h": 90,
+      "unites": 6,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de spécifications et de documents de référence.",
+        "À partir de plans et de devis.",
+        "À partir des normes et des règlements en vigueur.",
+        "Relativement à l'exécution de dessins de développement et de croquis de charpenterie-menuiserie.",
+        "À l'aide des instruments de traçage et d'une table à dessin."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Rassembler l'information nécessaire.",
+          "criteres": [
+            { "id": "C4-E1-1", "texte": "Choix judicieux des plans." },
+            { "id": "C4-E1-2", "texte": "Sélection de l'information nécessaire (normes, règlements et documentation)." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Interpréter des plans et des devis.",
+          "criteres": [
+            { "id": "C4-E2-1", "texte": "Interprétation juste des informations contenues dans les légendes, les cotes, les symboles et les conventions." },
+            { "id": "C4-E2-2", "texte": "Interprétation juste des devis." },
+            { "id": "C4-E2-3", "texte": "Repérage exact des détails de coupe." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Tracer diverses figures géométriques liées à des dessins de développement.",
+          "criteres": [
+            { "id": "C4-E3-1", "texte": "Respect des proportions des figures." },
+            { "id": "C4-E3-2", "texte": "Figuration conforme au type de développement." },
+            { "id": "C4-E3-3", "texte": "Précision du tracé." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Tracer à main levée les projections orthogonales d'un objet technique simple.",
+          "criteres": [
+            { "id": "C4-E4-1", "texte": "Respect des proportions des figures." },
+            { "id": "C4-E4-2", "texte": "Représentation conforme au modèle." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Tracer différentes vues de plans de construction.",
+          "criteres": [
+            { "id": "C4-E5-1", "texte": "Sélection judicieuse des vues et des coupes." },
+            { "id": "C4-E5-2", "texte": "Utilisation juste des échelles de mesure." },
+            { "id": "C4-E5-3", "texte": "Conformité du plan avec le devis." },
+            { "id": "C4-E5-4", "texte": "Emplacement juste des symboles et des cotes." },
+            { "id": "C4-E5-5", "texte": "Clarté du dessin." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Exécuter un croquis à partir de relevés de données.",
+          "criteres": [
+            { "id": "C4-E6-1", "texte": "Précision des relevés." },
+            { "id": "C4-E6-2", "texte": "Transposition exacte des données." },
+            { "id": "C4-E6-3", "texte": "Conformité du dessin avec les données relevées." },
+            { "id": "C4-E6-4", "texte": "Clarté du dessin." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C4-G-1", "texte": "Identification précise des données.", "transversal": false },
+        { "id": "C4-G-2", "texte": "Association juste des données aux différents plans et devis.", "transversal": false },
+        { "id": "C4-G-3", "texte": "Qualité du produit fini.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 5,
+      "code": "261683",
+      "enonce": "Effectuer des calculs relatifs à la planification.",
+      "titre_court": "Calculs de planification",
+      "duree_h": 45,
+      "unites": 3,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de données concrètes.",
+        "À partir de plans et de devis.",
+        "À l'aide de la calculatrice.",
+        "À l'aide d'une table de conversion."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Effectuer des opérations de base.",
+          "criteres": [
+            { "id": "C5-E1-1", "texte": "Utilisation et conversion juste des unités de mesure relatives aux systèmes impérial et international." },
+            { "id": "C5-E1-2", "texte": "Précision des calculs et des conversions." },
+            { "id": "C5-E1-3", "texte": "Raisonnement logique." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Effectuer des calculs de rapports et de proportions.",
+          "criteres": [
+            { "id": "C5-E2-1", "texte": "Bon choix de la variable à isoler." },
+            { "id": "C5-E2-2", "texte": "Utilisation appropriée de la règle de trois." },
+            { "id": "C5-E2-3", "texte": "Calcul juste des pourcentages." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Calculer des périmètres, des angles, des volumes, des surfaces et des diagonales.",
+          "criteres": [
+            { "id": "C5-E3-1", "texte": "Choix approprié de la méthode de calcul." },
+            { "id": "C5-E3-2", "texte": "Utilisation juste de l'unité de mesure." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Calculer les quantités de matériaux nécessaires à la réalisation d'un ouvrage.",
+          "criteres": [
+            { "id": "C5-E4-1", "texte": "Interprétation juste des données du plan." },
+            { "id": "C5-E4-2", "texte": "Justesse du raisonnement." },
+            { "id": "C5-E4-3", "texte": "Exactitude des quantités." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Dimensionner des matériaux pour un ouvrage de construction.",
+          "criteres": [
+            { "id": "C5-E5-1", "texte": "Analyse juste des besoins." },
+            { "id": "C5-E5-2", "texte": "Calcul précis des données." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C5-G-1", "texte": "Choix approprié des opérations.", "transversal": false },
+        { "id": "C5-G-2", "texte": "Exactitude des calculs effectués.", "transversal": false },
+        { "id": "C5-G-3", "texte": "Logique de la démarche.", "transversal": false },
+        { "id": "C5-G-4", "texte": "Planification juste.", "transversal": false }
+      ]
+    },
+    {
+      "numero": 6,
+      "code": "261694",
+      "enonce": "Effectuer des opérations d'alignement et de nivellement.",
+      "titre_court": "Alignement et nivellement",
+      "duree_h": 60,
+      "unites": 4,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de directives ou de spécifications relatives à des plans d'implantation ou de localisation.",
+        "À l'aide d'un coéquipier.",
+        "À l'aide d'instruments d'alignement et de nivellement tels qu'un niveau optique, un laser ou un théodolite."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C6-E1-1", "texte": "Interprétation juste du plan d'implantation ou de localisation." },
+            { "id": "C6-E1-2", "texte": "Planification adéquate du travail à effectuer." },
+            { "id": "C6-E1-3", "texte": "Prise en considération de l'environnement immédiat." },
+            { "id": "C6-E1-4", "texte": "Vérification correcte des mesures." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Localiser son ouvrage.",
+          "criteres": [
+            { "id": "C6-E2-1", "texte": "Identification précise des repères de terrain." },
+            { "id": "C6-E2-2", "texte": "Transposition correcte des données." },
+            { "id": "C6-E2-3", "texte": "Installation précise des repères de creusage." },
+            { "id": "C6-E2-4", "texte": "Application appropriée des méthodes d'équerrage par mesurage et par instrument." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Construire les sièges d'alignement.",
+          "criteres": [
+            { "id": "C6-E3-1", "texte": "Choix judicieux du type de chevalet." },
+            { "id": "C6-E3-2", "texte": "Emplacement approprié des chevalets." },
+            { "id": "C6-E3-3", "texte": "Fabrication conforme aux techniques de construction." },
+            { "id": "C6-E3-4", "texte": "Identification juste de l'emplacement des cordeaux." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Établir des niveaux.",
+          "criteres": [
+            { "id": "C6-E4-1", "texte": "Respect des données du plan." },
+            { "id": "C6-E4-2", "texte": "Établissement conforme d'un repère de nivellement." },
+            { "id": "C6-E4-3", "texte": "Mise en station appropriée." },
+            { "id": "C6-E4-4", "texte": "Précision des lectures et des visées." },
+            { "id": "C6-E4-5", "texte": "Repérage précis des différentes élévations." },
+            { "id": "C6-E4-6", "texte": "Vérification précise des données inscrites." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Ranger et nettoyer.",
+          "criteres": [
+            { "id": "C6-E5-1", "texte": "Nettoyage approprié des instruments et des accessoires." },
+            { "id": "C6-E5-2", "texte": "Rangement approprié des instruments." },
+            { "id": "C6-E5-3", "texte": "Propreté des lieux." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C6-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C6-G-2", "texte": "Utilisation efficace et sécuritaire de l'outillage et de l'appareillage.", "transversal": true },
+        { "id": "C6-G-3", "texte": "Transposition exacte des données tirées du plan.", "transversal": false },
+        { "id": "C6-G-4", "texte": "Exactitude de l'emplacement.", "transversal": false }
+      ]
+    },
+    {
+      "numero": 7,
+      "code": "261703",
+      "enonce": "Effectuer des activités d'échafaudage, de levage et de manutention.",
+      "titre_court": "Échafaudage, levage et manutention",
+      "duree_h": 45,
+      "unites": 3,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de situations de travail propre au métier.",
+        "À partir des données provenant du Code de sécurité pour les travaux de construction.",
+        "À l'aide des outils et des matériaux nécessaires.",
+        "À l'aide de l'équipement de protection individuelle et d'échafaudage tubulaire à cadre métallique, d'échafaudage ciseau, d'une échelle, d'élingues de câbles et d'appareils de levage."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C7-E1-1", "texte": "Choix judicieux des échafaudages." },
+            { "id": "C7-E1-2", "texte": "Choix et préparation appropriés des accessoires de sécurité." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Préparer et installer les composants des échafaudages.",
+          "criteres": [
+            { "id": "C7-E2-1", "texte": "Installation convenable des bases d'appui." },
+            { "id": "C7-E2-2", "texte": "Choix approprié des dispositifs de blocage." },
+            { "id": "C7-E2-3", "texte": "Précision de l'alignement et des niveaux." },
+            { "id": "C7-E2-4", "texte": "Sélection judicieuse des composants." },
+            { "id": "C7-E2-5", "texte": "Respect des techniques de montage et de démontage." },
+            { "id": "C7-E2-6", "texte": "Protection individuelle et d'autrui conforme au Code de sécurité pour les travaux de construction." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Installer les équipements et leurs accessoires de sécurité.",
+          "criteres": [
+            { "id": "C7-E3-1", "texte": "Solidité des ancrages." },
+            { "id": "C7-E3-2", "texte": "Présence de moyens d'accès conformes." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Utiliser un échafaudage ciseau.",
+          "criteres": [
+            { "id": "C7-E4-1", "texte": "Stabilisation efficace de l'appareil." },
+            { "id": "C7-E4-2", "texte": "Utilisation sécuritaire selon les règles du fabricant." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Déplacer du matériel.",
+          "criteres": [
+            { "id": "C7-E5-1", "texte": "Estimation correcte du poids du matériel." },
+            { "id": "C7-E5-2", "texte": "Choix judicieux des élingues et des câbles." },
+            { "id": "C7-E5-3", "texte": "Choix judicieux des appareils de levage." },
+            { "id": "C7-E5-4", "texte": "Utilisation appropriée de méthodes d'attache." },
+            { "id": "C7-E5-5", "texte": "Respect des techniques de levage." },
+            { "id": "C7-E5-6", "texte": "Interprétation juste des signaux du grutier." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Vérifier le travail.",
+          "criteres": [
+            { "id": "C7-E6-1", "texte": "Vérification minutieuse de la qualité du travail." },
+            { "id": "C7-E6-2", "texte": "Rétablissement des niveaux en fonction de la séquence de travail et de l'affaissement du sol." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C7-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C7-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C7-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true },
+        { "id": "C7-G-4", "texte": "Respect de l'environnement.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 8,
+      "code": "261716",
+      "enonce": "Fabriquer et installer l'ameublement et les accessoires de finition.",
+      "titre_court": "Ameublement et accessoires",
+      "duree_h": 90,
+      "unites": 6,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de directives ou de spécifications.",
+        "À partir de bois massif et de panneaux de matériaux dérivés de bois.",
+        "À partir de stratifié.",
+        "À l'aide de quincailleries et d'accessoires d'ameublement.",
+        "À l'aide des outils et des machines-outils."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C8-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C8-E1-2", "texte": "Calcul exact des quantités." },
+            { "id": "C8-E1-3", "texte": "Établissement adéquat de la séquence de travail." },
+            { "id": "C8-E1-4", "texte": "Représentation appropriée au moyen d'un croquis." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Préparer l'équipement.",
+          "criteres": [
+            { "id": "C8-E2-1", "texte": "Choix approprié de l'équipement et des accessoires." },
+            { "id": "C8-E2-2", "texte": "Réglage correct des machines-outils." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Couper, façonner et poncer le matériel.",
+          "criteres": [
+            { "id": "C8-E3-1", "texte": "Choix judicieux des matériaux." },
+            { "id": "C8-E3-2", "texte": "Utilisation juste des techniques d'usinage." },
+            { "id": "C8-E3-3", "texte": "Technique efficace de limage et de ponçage." },
+            { "id": "C8-E3-4", "texte": "Respect des dimensions." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Assembler une unité d'ameublement.",
+          "criteres": [
+            { "id": "C8-E4-1", "texte": "Choix judicieux des modes et des liens d'assemblage." },
+            { "id": "C8-E4-2", "texte": "Choix approprié des accessoires." },
+            { "id": "C8-E4-3", "texte": "Précision et solidité des assemblages." },
+            { "id": "C8-E4-4", "texte": "Précision des modes d'installation." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Localiser et fixer les unités d'ameublement.",
+          "criteres": [
+            { "id": "C8-E5-1", "texte": "Précision des niveaux et des emplacements." },
+            { "id": "C8-E5-2", "texte": "Choix judicieux du type d'ancrage." },
+            { "id": "C8-E5-3", "texte": "Technique appropriée d'installation." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Installer et fixer un comptoir recouvert de stratifié.",
+          "criteres": [
+            { "id": "C8-E6-1", "texte": "Choix judicieux des organes d'assemblage." },
+            { "id": "C8-E6-2", "texte": "Respect de la technique d'installation." },
+            { "id": "C8-E6-3", "texte": "Précision du travail." }
+          ]
+        },
+        {
+          "numero": 7,
+          "enonce": "Vérifier la qualité du travail.",
+          "criteres": [
+            { "id": "C8-E7-1", "texte": "Vérification minutieuse de la qualité du travail." },
+            { "id": "C8-E7-2", "texte": "Ajustement adéquat des éléments mobiles." },
+            { "id": "C8-E7-3", "texte": "Souci de la protection des matériaux finis." },
+            { "id": "C8-E7-4", "texte": "Esthétique des corrections et des retouches." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C8-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C8-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C8-G-3", "texte": "Utilisation efficace et sécuritaire des outils et des machines-outils.", "transversal": true },
+        { "id": "C8-G-4", "texte": "Conformité du travail avec le plan d'atelier.", "transversal": false },
+        { "id": "C8-G-5", "texte": "Soin particulier apporté à la qualité et à l'esthétique du produit fini.", "transversal": true },
+        { "id": "C8-G-6", "texte": "Respect de l'environnement.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 9,
+      "code": "261727",
+      "enonce": "Construire des coffrages d'empattements, de murs de fondation et de murs de béton.",
+      "titre_court": "Coffrages d'empattements et de murs",
+      "duree_h": 105,
+      "unites": 7,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de directives ou de spécifications.",
+        "À partir d'un plan de fondation ou de mur.",
+        "À l'aide des outils, de l'équipement et des matériaux nécessaires.",
+        "À l'aide du pistolet de scellement et des ancrages appropriés.",
+        "Relativement à la construction de coffrages d'usage courant."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C9-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C9-E1-2", "texte": "Établissement adéquat des quantités de matériaux." },
+            { "id": "C9-E1-3", "texte": "Choix judicieux des coffrages et des composants." },
+            { "id": "C9-E1-4", "texte": "Représentation appropriée au moyen d'un croquis." },
+            { "id": "C9-E1-5", "texte": "Localisation précise des empattements." },
+            { "id": "C9-E1-6", "texte": "Fixation appropriée des cordeaux." },
+            { "id": "C9-E1-7", "texte": "Planification juste de l'installation, du nivellement et de l'équerrage du coffrage." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Installer les coffrages des empattements.",
+          "criteres": [
+            { "id": "C9-E2-1", "texte": "Installation correcte des panneaux (contreplaqué ou madrier), des piquets, des étais et des écarteurs." },
+            { "id": "C9-E2-2", "texte": "Installation adéquate des cloisons de dénivellation." },
+            { "id": "C9-E2-3", "texte": "Localisation adéquate de la clé et des joints d'étanchéité." },
+            { "id": "C9-E2-4", "texte": "Localisation adéquate du passage des tuyaux." },
+            { "id": "C9-E2-5", "texte": "Préparation et installation adéquates de gabarits qui serviront au soutien des tiges d'armature et aux ancrages." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Installer les coffrages des murs de béton.",
+          "criteres": [
+            { "id": "C9-E3-1", "texte": "Localisation adéquate de l'emplacement." },
+            { "id": "C9-E3-2", "texte": "Installation adéquate des panneaux, des tirants et des espaceurs." },
+            { "id": "C9-E3-3", "texte": "Installation adéquate des longerons." },
+            { "id": "C9-E3-4", "texte": "Localisation et installation adéquates des ouvertures, des ancrages et des fonds de clouage." },
+            { "id": "C9-E3-5", "texte": "Marquage précis de la ligne de coulée." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Assembler les coffrages permanents.",
+          "criteres": [
+            { "id": "C9-E4-1", "texte": "Installation adéquate de la lisse de stabilisation." },
+            { "id": "C9-E4-2", "texte": "Méthode d'assemblage des éléments conforme aux exigences du fabricant." },
+            { "id": "C9-E4-3", "texte": "Localisation et installation adéquates des ouvertures, des ancrages et des fonds de clouage." },
+            { "id": "C9-E4-4", "texte": "Marquage précis de la ligne de coulée." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Aplomber et ligner le coffrage.",
+          "criteres": [
+            { "id": "C9-E5-1", "texte": "Méthodes appropriées d'étaiement et de nivellement." },
+            { "id": "C9-E5-2", "texte": "Précision du nivellement et de l'alignement." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Vérifier le travail.",
+          "criteres": [
+            { "id": "C9-E6-1", "texte": "Vérification minutieuse de la qualité du travail (solidité, étanchéité, conformité aux plans, facilité de décoffrage)." }
+          ]
+        },
+        {
+          "numero": 7,
+          "enonce": "Ranger et nettoyer.",
+          "criteres": [
+            { "id": "C9-E7-1", "texte": "Méthode appropriée de démontage." },
+            { "id": "C9-E7-2", "texte": "Récupération et rangement adéquats." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C9-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C9-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C9-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 10,
+      "code": "261732",
+      "enonce": "Effectuer des activités liées à la pose de fondations profondes.",
+      "titre_court": "Fondations profondes",
+      "duree_h": 30,
+      "unites": 2,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de directives ou de spécifications.",
+        "À partir d'un plan et d'un devis.",
+        "À l'aide des outils, de l'équipement et des matériaux nécessaires."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C10-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C10-E1-2", "texte": "Vérification adéquate de l'état des équipements." },
+            { "id": "C10-E1-3", "texte": "Choix approprié des câbles et des élingues." },
+            { "id": "C10-E1-4", "texte": "Identification exacte de l'emplacement des pieux." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Préparer les équipements d'enfoncement.",
+          "criteres": [
+            { "id": "C10-E2-1", "texte": "Manipulation appropriée des équipements." },
+            { "id": "C10-E2-2", "texte": "Installation adéquate des raccords de hissage." },
+            { "id": "C10-E2-3", "texte": "Vérification et entretien adéquats des équipements." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Planifier les travaux de mise en place des pieux, des étançons et des attaches.",
+          "criteres": [
+            { "id": "C10-E3-1", "texte": "Choix des pieux conforme au plan." },
+            { "id": "C10-E3-2", "texte": "Emplacement des pieux, des étançons et des attaches conforme aux plans et devis." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Établir des repères pour guider l'emplacement des pieux.",
+          "criteres": [
+            { "id": "C10-E4-1", "texte": "Établissement juste de points de repères." },
+            { "id": "C10-E4-2", "texte": "Prise de mesure efficace." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C10-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C10-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C10-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 11,
+      "code": "261747",
+      "enonce": "Construire des coffrages de colonnes, de poutres, de dalles et d'escaliers de béton.",
+      "titre_court": "Colonnes, poutres et dalles",
+      "duree_h": 105,
+      "unites": 7,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de directives ou de spécifications.",
+        "À partir d'un plan et d'un devis.",
+        "À l'aide des outils et des matériaux nécessaires.",
+        "À l'aide d'échafaudages, de vérins, de longerons et de solives de bois et d'aluminium.",
+        "À l'aide du pistolet de scellement et des ancrages appropriés."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C11-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C11-E1-2", "texte": "Établissement adéquat des quantités de matériaux." },
+            { "id": "C11-E1-3", "texte": "Choix judicieux des coffrages et des composants." },
+            { "id": "C11-E1-4", "texte": "Représentation appropriée au moyen d'un croquis." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Déterminer l'emplacement des colonnes.",
+          "criteres": [
+            { "id": "C11-E2-1", "texte": "Localisation précise des colonnes à partir des lignes d'axe." },
+            { "id": "C11-E2-2", "texte": "Installation adéquate des collets." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Assembler et installer les coffrages de colonnes.",
+          "criteres": [
+            { "id": "C11-E3-1", "texte": "Méthode appropriée de fabrication." },
+            { "id": "C11-E3-2", "texte": "Positionnement des ceinturons conforme au plan." },
+            { "id": "C11-E3-3", "texte": "Localisation adéquate des ouvertures de nettoyage et de vérification." },
+            { "id": "C11-E3-4", "texte": "Étayage, équerrage et nivellement adéquats des colonnes." },
+            { "id": "C11-E3-5", "texte": "Solidité des assemblages." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Installer les longerons et les solives.",
+          "criteres": [
+            { "id": "C11-E4-1", "texte": "Localisation et installation adéquates des différents supports (vérins, échafaudages, etc.)." },
+            { "id": "C11-E4-2", "texte": "Installation des longerons et des solives conforme au plan." },
+            { "id": "C11-E4-3", "texte": "Nivellement adéquat des solives et des colonnes." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Poser les panneaux des poutres.",
+          "criteres": [
+            { "id": "C11-E5-1", "texte": "Disposition adéquate des éléments." },
+            { "id": "C11-E5-2", "texte": "Méthode appropriée de fabrication des murs latéraux de la poutre." },
+            { "id": "C11-E5-3", "texte": "Étayage, alignement et nivellement adéquats des poutres." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Installer et ajuster les panneaux de la dalle.",
+          "criteres": [
+            { "id": "C11-E6-1", "texte": "Disposition adéquate des supports." },
+            { "id": "C11-E6-2", "texte": "Installation et ajustement étanches des panneaux." },
+            { "id": "C11-E6-3", "texte": "Nivellement adéquat de la dalle." }
+          ]
+        },
+        {
+          "numero": 7,
+          "enonce": "Fabriquer et installer le garde-corps.",
+          "criteres": [
+            { "id": "C11-E7-1", "texte": "Fabrication et installation conformes au Code de sécurité pour les travaux de construction." }
+          ]
+        },
+        {
+          "numero": 8,
+          "enonce": "Construire les coffrages de différents types d'escaliers.",
+          "criteres": [
+            { "id": "C11-E8-1", "texte": "Précision des calculs." },
+            { "id": "C11-E8-2", "texte": "Traçage correct de l'épure." },
+            { "id": "C11-E8-3", "texte": "Installation adéquate des supports." },
+            { "id": "C11-E8-4", "texte": "Taillage et installation adéquats des contremarches." },
+            { "id": "C11-E8-5", "texte": "Étayage, alignement et nivellement adéquats du coffrage." }
+          ]
+        },
+        {
+          "numero": 9,
+          "enonce": "Vérifier le travail.",
+          "criteres": [
+            { "id": "C11-E9-1", "texte": "Vérification de la qualité du travail (solidité, étanchéité, conformité aux plans, facilité de décoffrage)." }
+          ]
+        },
+        {
+          "numero": 10,
+          "enonce": "Ranger et nettoyer.",
+          "criteres": [
+            { "id": "C11-E10-1", "texte": "Méthode appropriée de démontage." },
+            { "id": "C11-E10-2", "texte": "Récupération et rangement adéquats." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C11-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C11-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C11-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 12,
+      "code": "261754",
+      "enonce": "Construire des charpentes de planchers.",
+      "titre_court": "Charpentes de planchers",
+      "duree_h": 60,
+      "unites": 4,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de plans de charpente, de plans de montage et de devis.",
+        "À partir des données provenant du Code national du bâtiment.",
+        "À l'aide des outils, de l'équipement et des matériaux nécessaires."
+      ],
+      "note": "Le terme solive est employé pour désigner les solives à âme pleine et les poutrelles.",
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C12-E1-1", "texte": "Interprétation juste des plans." },
+            { "id": "C12-E1-2", "texte": "Établissement adéquat des quantités de matériaux." },
+            { "id": "C12-E1-3", "texte": "Représentation appropriée au moyen d'un croquis." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Installer la lisse d'assise.",
+          "criteres": [
+            { "id": "C12-E2-1", "texte": "Vérification juste des niveaux et de l'équerrage." },
+            { "id": "C12-E2-2", "texte": "Installation adéquate du joint d'étanchéité." },
+            { "id": "C12-E2-3", "texte": "Perçage adéquat de la lisse afin de la fixer aux boulons d'ancrage." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Ériger les éléments porteurs.",
+          "criteres": [
+            { "id": "C12-E3-1", "texte": "Techniques appropriées de fabrication." },
+            { "id": "C12-E3-2", "texte": "Emplacement exact des appuis sous la poutre." },
+            { "id": "C12-E3-3", "texte": "Alignement précis de la poutre." },
+            { "id": "C12-E3-4", "texte": "Érection conforme d'un mur porteur." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Installer les solives et les chevêtres.",
+          "criteres": [
+            { "id": "C12-E4-1", "texte": "Choix approprié des solives." },
+            { "id": "C12-E4-2", "texte": "Espacement exact des solives selon le Code national du bâtiment." },
+            { "id": "C12-E4-3", "texte": "Emplacement du bois d'ingénierie conforme au plan de montage." },
+            { "id": "C12-E4-4", "texte": "Ouverture de plancher conforme au plan." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Poser les entretoises et la barre anti-tension.",
+          "criteres": [
+            { "id": "C12-E5-1", "texte": "Taillage juste des croix de St-André." },
+            { "id": "C12-E5-2", "texte": "Installation conforme au plan des croix de St-André et des barres anti-tension." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Poser le sous-revêtement.",
+          "criteres": [
+            { "id": "C12-E6-1", "texte": "Disposition correcte des panneaux." },
+            { "id": "C12-E6-2", "texte": "Alignement précis des solives." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C12-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C12-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C12-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true },
+        { "id": "C12-G-4", "texte": "Conformité du travail avec les plans et le Code national du bâtiment.", "transversal": false },
+        { "id": "C12-G-5", "texte": "Précision des traçages.", "transversal": false }
+      ]
+    },
+    {
+      "numero": 13,
+      "code": "261766",
+      "enonce": "Construire des charpentes de murs.",
+      "titre_court": "Charpentes de murs",
+      "duree_h": 90,
+      "unites": 6,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de plans et de devis.",
+        "À partir des données provenant du Code national du bâtiment.",
+        "À l'aide des outils électriques et pneumatiques ainsi que de l'équipement et des matériaux nécessaires."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C13-E1-1", "texte": "Interprétation juste des plans." },
+            { "id": "C13-E1-2", "texte": "Établissement adéquat des quantités de matériaux." },
+            { "id": "C13-E1-3", "texte": "Établissement correct d'une liste de débit pour l'érection des murs." },
+            { "id": "C13-E1-4", "texte": "Représentation appropriée au moyen d'un croquis." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Installer et tracer les lisses.",
+          "criteres": [
+            { "id": "C13-E2-1", "texte": "Fixation sécuritaire de la lisse au plancher." },
+            { "id": "C13-E2-2", "texte": "Identification correcte des montants et des ouvertures." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Assembler les murs de charpente à pan vide en bois et en métal.",
+          "criteres": [
+            { "id": "C13-E3-1", "texte": "Fabrication des linteaux conforme au Code national du bâtiment." },
+            { "id": "C13-E3-2", "texte": "Précision de l'assemblage et de l'équerrage." },
+            { "id": "C13-E3-3", "texte": "Installation adéquate du sous-revêtement extérieur, du pare-air et des fourrures." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Relever et fixer les murs.",
+          "criteres": [
+            { "id": "C13-E4-1", "texte": "Choix et utilisation de moyens appropriés pour lever un mur." },
+            { "id": "C13-E4-2", "texte": "Nivellement précis des coins." },
+            { "id": "C13-E4-3", "texte": "Alignement précis des murs." },
+            { "id": "C13-E4-4", "texte": "Fixation et étaiement sécuritaires des murs." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Tracer et assembler des cloisons en bois et en métal.",
+          "criteres": [
+            { "id": "C13-E5-1", "texte": "Emplacement précis de la cloison sur le plancher." },
+            { "id": "C13-E5-2", "texte": "Traçage correct des montants et des ouvertures sur les lisses." },
+            { "id": "C13-E5-3", "texte": "Nivellement précis des cloisons et des ouvertures." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Ranger et nettoyer.",
+          "criteres": [
+            { "id": "C13-E6-1", "texte": "Récupération et rangement adéquats." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C13-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C13-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C13-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true },
+        { "id": "C13-G-4", "texte": "Conformité du travail avec les plans et le Code national du bâtiment.", "transversal": false },
+        { "id": "C13-G-5", "texte": "Souci constant de la propreté de l'environnement de travail.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 14,
+      "code": "261777",
+      "enonce": "Construire des toitures.",
+      "titre_court": "Toits",
+      "duree_h": 105,
+      "unites": 7,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de plans de charpente, de plans de montage et de devis.",
+        "À partir des données provenant du Code national du bâtiment.",
+        "À l'aide des outils électriques et pneumatiques ainsi que de l'équipement et des matériaux nécessaires."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C14-E1-1", "texte": "Interprétation juste des plans." },
+            { "id": "C14-E1-2", "texte": "Calcul exact des éléments de toiture." },
+            { "id": "C14-E1-3", "texte": "Établissement adéquat des quantités de matériaux." },
+            { "id": "C14-E1-4", "texte": "Représentation appropriée au moyen d'un croquis." },
+            { "id": "C14-E1-5", "texte": "Choix et préparation appropriés des échafaudages et des accessoires de sécurité." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Fabriquer le gabarit des fermes.",
+          "criteres": [
+            { "id": "C14-E2-1", "texte": "Respect des normes de construction et des dimensions." },
+            { "id": "C14-E2-2", "texte": "Méthode appropriée de fabrication." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Tracer, tailler et assembler les composants d'une toiture.",
+          "criteres": [
+            { "id": "C14-E3-1", "texte": "Utilisation appropriée de l'équerre de charpente." },
+            { "id": "C14-E3-2", "texte": "Précision du tracé." },
+            { "id": "C14-E3-3", "texte": "Choix approprié des goussets : bois, métal, dimensions, qualité." },
+            { "id": "C14-E3-4", "texte": "Ancrage suffisant des goussets." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Installer les fermes, les chevrons et les contreventements.",
+          "criteres": [
+            { "id": "C14-E4-1", "texte": "Vérification minutieuse de la charpente : trait carré et alignement des murs." },
+            { "id": "C14-E4-2", "texte": "Espacement exact des chevrons selon le Code national du bâtiment." },
+            { "id": "C14-E4-3", "texte": "Préparation adéquate en vue du levage des fermes." },
+            { "id": "C14-E4-4", "texte": "Emplacement des fermes et du contreventement conforme au plan de montage." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Installer le revêtement intermédiaire.",
+          "criteres": [
+            { "id": "C14-E5-1", "texte": "Disposition correcte des panneaux." },
+            { "id": "C14-E5-2", "texte": "Alignement précis des fermes." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Fabriquer les lucarnes.",
+          "criteres": [
+            { "id": "C14-E6-1", "texte": "Respect des proportions." },
+            { "id": "C14-E6-2", "texte": "Méthodes appropriées d'assemblage des composants et d'ancrage de ces derniers à la toiture." }
+          ]
+        },
+        {
+          "numero": 7,
+          "enonce": "Installer les accessoires complémentaires et les éléments architecturaux.",
+          "criteres": [
+            { "id": "C14-E7-1", "texte": "Respect des spécifications du fabricant." },
+            { "id": "C14-E7-2", "texte": "Méthodes appropriées d'ancrage des accessoires et des éléments à la toiture." }
+          ]
+        },
+        {
+          "numero": 8,
+          "enonce": "Installer les solins et le recouvrement (bardeaux d'asphalte et métalliques).",
+          "criteres": [
+            { "id": "C14-E8-1", "texte": "Étanchéité des solins à la jonction des accessoires et des arêtes (noues, intersections)." },
+            { "id": "C14-E8-2", "texte": "Installation adéquate et esthétique de l'élément de départ (larmier)." },
+            { "id": "C14-E8-3", "texte": "Méthode d'installation du recouvrement conforme aux exigences du fabricant." },
+            { "id": "C14-E8-4", "texte": "Finition appropriée du recouvrement à la jonction des accessoires et des arêtes (faîtage, arêtier, noues, intersections)." }
+          ]
+        },
+        {
+          "numero": 9,
+          "enonce": "Vérifier la qualité du travail.",
+          "criteres": [
+            { "id": "C14-E9-1", "texte": "Réparation appropriée du produit de recouvrement." },
+            { "id": "C14-E9-2", "texte": "Soin particulier apporté à la qualité et à l'esthétique du produit fini." }
+          ]
+        },
+        {
+          "numero": 10,
+          "enonce": "Ranger et nettoyer.",
+          "criteres": [
+            { "id": "C14-E10-1", "texte": "Récupération et rangement adéquats." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C14-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C14-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C14-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true },
+        { "id": "C14-G-4", "texte": "Conformité du travail avec les plans et le Code national du bâtiment.", "transversal": false },
+        { "id": "C14-G-5", "texte": "Qualité du produit fini.", "transversal": true },
+        { "id": "C14-G-6", "texte": "Souci constant de la propreté de l'environnement de travail.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 15,
+      "code": "261783",
+      "enonce": "Effectuer des travaux d'isolation, d'insonorisation et de ventilation.",
+      "titre_court": "Travaux d'isolation, d'insonorisation et de ventilation",
+      "duree_h": 45,
+      "unites": 3,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de plans et de devis.",
+        "À partir des normes et des règlements en vigueur.",
+        "À partir des fiches techniques des produits.",
+        "À l'aide des outils, de l'équipement, des produits et des matériaux nécessaires."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C15-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C15-E1-2", "texte": "Planification acceptable des quantités de matériaux." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Sélectionner les produits isolants et insonorisants en fonction de l'ouvrage.",
+          "criteres": [
+            { "id": "C15-E2-1", "texte": "Choix approprié du produit en fonction de l'ouvrage et des normes." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Calculer la valeur isolante.",
+          "criteres": [
+            { "id": "C15-E3-1", "texte": "Précision du résultat." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Installer les produits isolants et le pare-vapeur.",
+          "criteres": [
+            { "id": "C15-E4-1", "texte": "Méthodes appropriées d'installation des produits isolants et du pare-vapeur." },
+            { "id": "C15-E4-2", "texte": "Scellement convenable des joints." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Isoler et calfeutrer les portes et les fenêtres.",
+          "criteres": [
+            { "id": "C15-E5-1", "texte": "Méthode appropriée d'installation des produits isolants." },
+            { "id": "C15-E5-2", "texte": "Étanchéité adéquate à la jonction des cadres de porte et de fenêtre." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Ventiler l'entretoit.",
+          "criteres": [
+            { "id": "C15-E6-1", "texte": "Choix approprié des éléments de ventilation." },
+            { "id": "C15-E6-2", "texte": "Installation adéquate d'un déflecteur." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C15-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C15-G-2", "texte": "Planification et organisation convenables du travail.", "transversal": true },
+        { "id": "C15-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true },
+        { "id": "C15-G-4", "texte": "Qualité du produit fini.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 16,
+      "code": "261797",
+      "enonce": "Effectuer des travaux de finition extérieure.",
+      "titre_court": "Finition extérieure",
+      "duree_h": 105,
+      "unites": 7,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de plans et de devis.",
+        "À partir de surfaces préalablement préparées.",
+        "À partir des données provenant du Code national du bâtiment.",
+        "À l'aide des outils, des machines-outils, de l'équipement, des produits et des matériaux nécessaires."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C16-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C16-E1-2", "texte": "Planification acceptable des quantités de matériaux." },
+            { "id": "C16-E1-3", "texte": "Choix et préparation appropriés des échafaudages et des accessoires de sécurité." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Installer les bâtis de portes et de fenêtres.",
+          "criteres": [
+            { "id": "C16-E2-1", "texte": "Respect des hauteurs d'installation." },
+            { "id": "C16-E2-2", "texte": "Respect de l'équerrage et du nivellement." },
+            { "id": "C16-E2-3", "texte": "Nombre approprié de cales et d'ancrages." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Recouvrir d'aluminium les éléments architecturaux (contour de portes et de fenêtres).",
+          "criteres": [
+            { "id": "C16-E3-1", "texte": "Installation adéquate du bâti." },
+            { "id": "C16-E3-2", "texte": "Préparation adéquate d'un gabarit de travail." },
+            { "id": "C16-E3-3", "texte": "Taillage et pliage conformes au bâti." },
+            { "id": "C16-E3-4", "texte": "Respect de la séquence de travail." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Installer les solins et les moulures.",
+          "criteres": [
+            { "id": "C16-E4-1", "texte": "Étanchéité autour des ouvertures et à la jonction de la fondation." },
+            { "id": "C16-E4-2", "texte": "Taillage adéquat des moulures." },
+            { "id": "C16-E4-3", "texte": "Installation adéquate des moulures." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Installer les revêtements extérieurs de bois, de vinyle et de matériau de fibre de bois.",
+          "criteres": [
+            { "id": "C16-E5-1", "texte": "Technique de taillage appropriée des revêtements." },
+            { "id": "C16-E5-2", "texte": "Respect des techniques de pose des revêtements selon les spécifications du fabricant." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Finir les avant-toits et les débords.",
+          "criteres": [
+            { "id": "C16-E6-1", "texte": "Installation adéquate du recouvrement de la sous-face du débord de toit." },
+            { "id": "C16-E6-2", "texte": "Méthode de fixation appropriée de la bordure de toit." }
+          ]
+        },
+        {
+          "numero": 7,
+          "enonce": "Calfeutrer autour des ouvertures et des intersections.",
+          "criteres": [
+            { "id": "C16-E7-1", "texte": "Choix judicieux du produit." },
+            { "id": "C16-E7-2", "texte": "Méthode appropriée d'installation." }
+          ]
+        },
+        {
+          "numero": 8,
+          "enonce": "Vérifier la qualité du travail.",
+          "criteres": [
+            { "id": "C16-E8-1", "texte": "Vérification minutieuse de la qualité du travail." },
+            { "id": "C16-E8-2", "texte": "Réparation appropriée du produit de recouvrement de mur." },
+            { "id": "C16-E8-3", "texte": "Souci de la protection des matériaux finis." }
+          ]
+        },
+        {
+          "numero": 9,
+          "enonce": "Ranger et nettoyer.",
+          "criteres": [
+            { "id": "C16-E9-1", "texte": "Récupération et rangement adéquats." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C16-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C16-G-2", "texte": "Planification et organisation appropriées du travail.", "transversal": true },
+        { "id": "C16-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true },
+        { "id": "C16-G-4", "texte": "Conformité du travail avec les plans.", "transversal": false },
+        { "id": "C16-G-5", "texte": "Précision du travail.", "transversal": true },
+        { "id": "C16-G-6", "texte": "Souci constant de la qualité et de l'esthétique de l'ouvrage réalisé.", "transversal": true },
+        { "id": "C16-G-7", "texte": "Souci constant de la propreté de l'environnement de travail.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 17,
+      "code": "261808",
+      "enonce": "Effectuer des travaux de finition intérieure.",
+      "titre_court": "Finition intérieure",
+      "duree_h": 120,
+      "unites": 8,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de plans et de devis.",
+        "À partir de surfaces préalablement préparées.",
+        "À partir des données provenant du Code national du bâtiment.",
+        "À l'aide des outils électriques et pneumatiques ainsi que de l'équipement et des matériaux nécessaires."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C17-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C17-E1-2", "texte": "Établissement d'un plan de travail logique." },
+            { "id": "C17-E1-3", "texte": "Planification adéquate des quantités de matériaux." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Installer les fourrures et le fond de clouage.",
+          "criteres": [
+            { "id": "C17-E2-1", "texte": "Localisation des fourrures en conformité avec les normes en vigueur." },
+            { "id": "C17-E2-2", "texte": "Installation adéquate des fourrures et des fonds de clouage." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Installer le revêtement intérieur sur les murs et le plafond.",
+          "criteres": [
+            { "id": "C17-E3-1", "texte": "Techniques appropriées de taillage et de pose." },
+            { "id": "C17-E3-2", "texte": "Fixation appropriée en conformité avec les normes du fabricant." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Effectuer le soufflage du cadre de porte extérieur et de la fenêtre.",
+          "criteres": [
+            { "id": "C17-E4-1", "texte": "Choix judicieux des matériaux." },
+            { "id": "C17-E4-2", "texte": "Précision du taillage." },
+            { "id": "C17-E4-3", "texte": "Installation adéquate." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Installer les portes intérieures, les chambranles et les accessoires.",
+          "criteres": [
+            { "id": "C17-E5-1", "texte": "Fabrication correcte du cadre." },
+            { "id": "C17-E5-2", "texte": "Installation précise des portes et des accessoires de quincaillerie s'y rattachant." },
+            { "id": "C17-E5-3", "texte": "Ajustement adéquat de la distance au contour, de l'équerrage et du nivellement." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Installer les supports de la tablette et la barre de soutien (garde-robe).",
+          "criteres": [
+            { "id": "C17-E6-1", "texte": "Précision du taillage." },
+            { "id": "C17-E6-2", "texte": "Respect des règles et des normes en vigueur." },
+            { "id": "C17-E6-3", "texte": "Ancrage et ponçage appropriés." }
+          ]
+        },
+        {
+          "numero": 7,
+          "enonce": "Installer les plafonds suspendus.",
+          "criteres": [
+            { "id": "C17-E7-1", "texte": "Localisation correcte à l'aide d'un croquis de la disposition des panneaux et des tés principaux." },
+            { "id": "C17-E7-2", "texte": "Localisation et installation adéquates du profilé mural et des supports." },
+            { "id": "C17-E7-3", "texte": "Installation adéquate des tés principaux et secondaires." },
+            { "id": "C17-E7-4", "texte": "Installation correcte des panneaux." }
+          ]
+        },
+        {
+          "numero": 8,
+          "enonce": "Installer les parquets en bois et en composite.",
+          "criteres": [
+            { "id": "C17-E8-1", "texte": "Établissement correct de la séquence de travail (installation, ponçage, finition)." },
+            { "id": "C17-E8-2", "texte": "Préparation adéquate du sous-plancher." },
+            { "id": "C17-E8-3", "texte": "Disposition appropriée des lames de bois." },
+            { "id": "C17-E8-4", "texte": "Précision de la pose des lames de bois et des panneaux en composite." }
+          ]
+        },
+        {
+          "numero": 9,
+          "enonce": "Poser les plinthes de finition.",
+          "criteres": [
+            { "id": "C17-E9-1", "texte": "Précision du taillage." },
+            { "id": "C17-E9-2", "texte": "Méthode appropriée de fixation." }
+          ]
+        },
+        {
+          "numero": 10,
+          "enonce": "Vérifier la qualité du travail.",
+          "criteres": [
+            { "id": "C17-E10-1", "texte": "Vérification minutieuse de la qualité du travail." },
+            { "id": "C17-E10-2", "texte": "Souci de la protection des matériaux finis." },
+            { "id": "C17-E10-3", "texte": "Réparation appropriée du produit de recouvrement de murs et de planchers." }
+          ]
+        },
+        {
+          "numero": 11,
+          "enonce": "Ranger et nettoyer.",
+          "criteres": [
+            { "id": "C17-E11-1", "texte": "Récupération et rangement adéquats." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C17-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C17-G-2", "texte": "Planification et organisation appropriées du travail.", "transversal": true },
+        { "id": "C17-G-3", "texte": "Utilisation efficace et sécuritaire des outils et de l'équipement.", "transversal": true },
+        { "id": "C17-G-4", "texte": "Conformité du travail avec les plans.", "transversal": false },
+        { "id": "C17-G-5", "texte": "Précision du travail.", "transversal": true },
+        { "id": "C17-G-6", "texte": "Souci constant de la qualité et de l'esthétique de l'ouvrage réalisé.", "transversal": true },
+        { "id": "C17-G-7", "texte": "Souci constant de la propreté de l'environnement de travail.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 18,
+      "code": "261818",
+      "enonce": "Construire des escaliers de bois.",
+      "titre_court": "Construction d'escaliers",
+      "duree_h": 120,
+      "unites": 8,
+      "type": "comportement",
+      "contexte_realisation": [
+        "À partir de directives ou de spécifications.",
+        "À partir des règlements et des normes en vigueur.",
+        "À l'aide de la calculatrice.",
+        "À l'aide des instruments de traçage.",
+        "À l'aide des outils et des équipements appropriés.",
+        "À l'aide des matériaux et de la quincaillerie nécessaire."
+      ],
+      "elements": [
+        {
+          "numero": 1,
+          "enonce": "Planifier le travail.",
+          "criteres": [
+            { "id": "C18-E1-1", "texte": "Interprétation juste des données." },
+            { "id": "C18-E1-2", "texte": "Précision des calculs." },
+            { "id": "C18-E1-3", "texte": "Conformité et concordance des calculs avec les dimensions réelles." },
+            { "id": "C18-E1-4", "texte": "Planification ordonnée du travail." }
+          ]
+        },
+        {
+          "numero": 2,
+          "enonce": "Tracer et tailler les limons.",
+          "criteres": [
+            { "id": "C18-E2-1", "texte": "Choix judicieux des matériaux." },
+            { "id": "C18-E2-2", "texte": "Méthode appropriée de traçage." },
+            { "id": "C18-E2-3", "texte": "Précision du taillage." }
+          ]
+        },
+        {
+          "numero": 3,
+          "enonce": "Fabriquer les marches et les contremarches et les fixer aux limons.",
+          "criteres": [
+            { "id": "C18-E3-1", "texte": "Établissement ordonné de la séquence de travail." },
+            { "id": "C18-E3-2", "texte": "Choix judicieux des matériaux." },
+            { "id": "C18-E3-3", "texte": "Précision des pièces usinées." },
+            { "id": "C18-E3-4", "texte": "Respect de l'assemblage des marches et des contremarches pour les escaliers droits, à paliers et à marches d'angle." },
+            { "id": "C18-E3-5", "texte": "Mesure précise et constante des marches et des contremarches." }
+          ]
+        },
+        {
+          "numero": 4,
+          "enonce": "Fixer l'escalier.",
+          "criteres": [
+            { "id": "C18-E4-1", "texte": "Méthode appropriée de travail." },
+            { "id": "C18-E4-2", "texte": "Technique d'ancrage appropriée." },
+            { "id": "C18-E4-3", "texte": "Précision de la coupe de tête et de pied." }
+          ]
+        },
+        {
+          "numero": 5,
+          "enonce": "Finir l'escalier.",
+          "criteres": [
+            { "id": "C18-E5-1", "texte": "Obturation convenable des trous." },
+            { "id": "C18-E5-2", "texte": "Ponçage approprié." },
+            { "id": "C18-E5-3", "texte": "Finition appropriée du contour du puits." }
+          ]
+        },
+        {
+          "numero": 6,
+          "enonce": "Installer la main courante et la balustrade.",
+          "criteres": [
+            { "id": "C18-E6-1", "texte": "Utilisation appropriée de la technique de pose des ancrages." },
+            { "id": "C18-E6-2", "texte": "Distance appropriée entre les balustres." },
+            { "id": "C18-E6-3", "texte": "Hauteur de la main courante conforme aux normes en vigueur." }
+          ]
+        }
+      ],
+      "criteres_globaux": [
+        { "id": "C18-G-1", "texte": "Application stricte des règles de santé et de sécurité.", "transversal": true },
+        { "id": "C18-G-2", "texte": "Conformité du travail avec les plans.", "transversal": false },
+        { "id": "C18-G-3", "texte": "Précision du travail.", "transversal": true },
+        { "id": "C18-G-4", "texte": "Souci constant de la qualité et de l'esthétique de l'ouvrage réalisé.", "transversal": true },
+        { "id": "C18-G-5", "texte": "Souci constant de la propreté de l'environnement de travail.", "transversal": true }
+      ]
+    },
+    {
+      "numero": 19,
+      "code": "261821",
+      "enonce": "Préparer son intégration au marché du travail.",
+      "titre_court": "Intégration au marché du travail",
+      "duree_h": 15,
+      "unites": 1,
+      "type": "situation",
+      "elements": [
+        { "numero": 1, "enonce": "Discerner les rôles et responsabilités des différents organismes de l'industrie de la construction." },
+        { "numero": 2, "enonce": "Évaluer ses champs d'intérêt relativement au marché du travail." },
+        { "numero": 3, "enonce": "Faire une synthèse de sa formation." }
+      ],
+      "phases": [
+        {
+          "code": "info",
+          "nom": "Phase d'information",
+          "criteres_participation": [
+            { "id": "C19-Pinfo-1", "texte": "Participe aux discussions et recueille des données sur la majorité des sujets à traiter." },
+            { "id": "C19-Pinfo-2", "texte": "Présente sa perception du métier en faisant le lien avec les données recueillies." },
+            { "id": "C19-Pinfo-3", "texte": "Présente son curriculum vitæ et une lettre de présentation." }
+          ]
+        },
+        {
+          "code": "real",
+          "nom": "Phase de réalisation",
+          "criteres_participation": [
+            { "id": "C19-Preal-1", "texte": "Prépare une liste d'employeurs à rencontrer pour un emploi." },
+            { "id": "C19-Preal-2", "texte": "Exprime convenablement ses champs d'intérêts au regard du marché du travail." },
+            { "id": "C19-Preal-3", "texte": "Participe aux activités." }
+          ]
+        },
+        {
+          "code": "synth",
+          "nom": "Phase de synthèse",
+          "criteres_participation": [
+            { "id": "C19-Psynth-1", "texte": "Fait part de ses opinions et de ses sentiments en ce qui concerne le métier." },
+            { "id": "C19-Psynth-2", "texte": "Présente sa démarche de recherche d'emploi." },
+            { "id": "C19-Psynth-3", "texte": "Participe à une rencontre en vue de dresser un bilan." }
+          ]
+        }
+      ]
+    }
+  ]
+}
